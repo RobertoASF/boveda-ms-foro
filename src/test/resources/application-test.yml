@@ -10,3 +10,6 @@ spring:
 seguridad:
   jwt:
     secreto: clave-de-pruebas-boveda-mitica-con-32-bytes
+
+servicio:
+  clave-interna: clave-interna-pruebas
