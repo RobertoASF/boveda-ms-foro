@@ -1,0 +1,2 @@
+-- Tablas del microservicio de foro.
+-- Ejecutar conectado como BOVEDA_FORO.
