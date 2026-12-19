@@ -16,12 +16,12 @@ VALUES ('Intercambios', 'intercambios', 'Busca y ofrece cartas entre jugadores. 
 INSERT INTO temas (categoria_id, titulo, contenido, autor_id, autor_nombre, producto_id, fijado, cantidad_comentarios)
 VALUES (1, 'Normas de la comunidad', 'Antes de publicar, revisa las normas: respeto entre jugadores, nada de spam ni ventas fuera de la tienda y sin datos personales en los temas. Los reportes los revisa el equipo de moderación.', 1, 'admin', NULL, 1, 0);
 INSERT INTO temas (categoria_id, titulo, contenido, autor_id, autor_nombre, producto_id, cantidad_comentarios)
-VALUES (2, '¿Vale la pena el Dragón Dorado promocional?', 'Estoy pensando en comprar el Dragón Dorado para mi mazo de Primera Era. ¿Alguien lo ha jugado en torneo? ¿Qué tal rinde contra mazos de aliados rápidos?', 3, 'cliente', 5, 2);
+VALUES (2, '¿Vale la pena Mundos Perdidos: Locura de Dragón?', 'Estoy pensando en comprar Locura de Dragón para mi mazo de Ragnarök en Primera Era Extendido. ¿Alguien probó las cartas nuevas en torneo? ¿Qué tal rinden contra mazos de aliados rápidos?', 3, 'cliente', 5, 2);
 INSERT INTO temas (categoria_id, titulo, contenido, autor_id, autor_nombre, producto_id, cantidad_comentarios)
-VALUES (4, 'Primeras impresiones del display de Imperio', 'Abrí un display de Imperio y salieron tres ultra raras. Comparto la lista para quien quiera armar el mazo base.', 3, 'cliente', 13, 0);
+VALUES (4, 'Primeras impresiones del display de Drácula', 'Abrí un display de Drácula: Rey Vampiro y salieron tres ultra raras. Comparto la lista para quien quiera armar el mazo base.', 3, 'cliente', 11, 0);
 
 INSERT INTO comentarios (tema_id, contenido, autor_id, autor_nombre)
-VALUES (2, 'Rinde bien si acompañas con oros de bajo costo. Contra aliados rápidos conviene tener respuestas en mano.', 2, 'moderador');
+VALUES (2, 'Las cartas rework suben bastante el nivel del mazo. Contra aliados rápidos conviene tener respuestas en mano.', 2, 'moderador');
 INSERT INTO comentarios (tema_id, contenido, autor_id, autor_nombre)
 VALUES (2, 'Gracias, voy a probarlo este fin de semana.', 3, 'cliente');
 
