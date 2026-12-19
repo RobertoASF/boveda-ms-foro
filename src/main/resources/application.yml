@@ -18,8 +18,8 @@ spring:
 seguridad:
   jwt:
     secreto: ${JWT_SECRETO:clave-local-boveda-mitica-solo-desarrollo-2026}
-  rutas-publicas:
-  rutas-publicas-get:
+  rutas-publicas: /interno/**
+  rutas-publicas-get: /api/foro/categorias,/api/foro/temas,/api/foro/temas/{id},/api/foro/comentarios/{id}
 
 management:
   endpoints:
@@ -30,3 +30,6 @@ management:
 springdoc:
   swagger-ui:
     path: /swagger-ui.html
+
+servicio:
+  clave-interna: ${CLAVE_INTERNA:clave-interna-local-boveda}
